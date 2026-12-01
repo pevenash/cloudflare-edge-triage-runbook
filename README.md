@@ -1,7 +1,7 @@
 # Cloudflare Developer Platform — Edge & Workers Triage Runbook
 
 **Author:** Pevenash (B.CS Cybersecurity | AI Data Operations & Enterprise IT Support)  
-**Live Diagnostic Worker:** https://edge-triage-worker.tpevenash.workers.dev`  
+**Live Diagnostic Worker:** https://edge-triage-worker.tpevenash.workers.dev  
 **Scope:** Rapid fault isolation across Cloudflare Edge, Workers / Workers AI, DNS, TLS, and Origin connectivity.
 
 ---
